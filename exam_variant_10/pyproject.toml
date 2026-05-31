@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "exam-variant-10"
+version = "0.1.0"
+description = "Екзамен ООП — Варіант 10. Агент паркінгу (Google ADK)"
+authors = ["Teexcy <teexcyusa@gmail.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+google-adk = "*"
+python-dotenv = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
