@@ -2,7 +2,7 @@
 name = "exam-variant-10"
 version = "0.1.0"
 description = "Екзамен ООП — Варіант 10. Агент паркінгу (Google ADK)"
-authors = ["Teexcy <teexcyusa@gmail.com>"]
+authors = ["Кушнір Андрій Назарович (КН-31) <akushnir2023@itcollege.lviv.ua>"]
 readme = "README.md"
 package-mode = false
 
